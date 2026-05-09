@@ -1,0 +1,95 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.calc-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f5f0;
+}
+
+.calc {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+  width: 300px;
+  overflow: hidden;
+  font-family: 'SF Pro Display', 'Segoe UI', sans-serif;
+}
+
+.display {
+  padding: 1.25rem;
+  background: #1a1a1a;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.expr {
+  font-size: 13px;
+  color: #888;
+  text-align: right;
+  min-height: 18px;
+  font-family: 'SF Mono', monospace;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.main-display {
+  font-size: 38px;
+  font-weight: 300;
+  color: #ffffff;
+  text-align: right;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: 'SF Mono', monospace;
+  margin-top: 4px;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: #e0e0e0;
+}
+
+.key {
+  border: none;
+  padding: 0;
+  background: #fafafa;
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: 400;
+  height: 68px;
+  cursor: pointer;
+  transition: background 0.1s, transform 0.08s;
+  font-family: inherit;
+}
+
+.key:hover { background: #f0f0f0; }
+.key:active { background: #e8e8e8; transform: scale(0.96); }
+
+.key.op { color: #185FA5; font-weight: 500; }
+
+.key.util {
+  background: #f0eeea;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
+.key.util:hover { background: #e8e6e2; }
+
+.key.eq {
+  background: #185FA5;
+  color: #fff;
+  font-weight: 500;
+}
+.key.eq:hover { background: #0C447C; }
+.key.eq:active { background: #042C53; }
+
+.key.zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 24px;
+}
